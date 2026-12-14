@@ -7,19 +7,23 @@
   - Built an interactive reporting solution focused on customer-level revenue, order behavior, and return patterns.
   - The project aims to understand customer contribution, purchasing trends, and changes in customer value over time.
 
-3. **Technology Stack**  
+3. Screenshot
+
+    ![Customer & Revenue Analysis Dashboard](https://github.com/ganeshtutika0/Territory_Lookup_Dashboard/blob/main/territory_lookup_dashboard.png)
+   ![Customer & Revenue Analysis Dashboard](https://github.com/ganeshtutika0/Territory_Lookup_Dashboard/blob/main/Customer_detail.png)
+4. **Technology Stack**  
   - Power BI  
   - Power Query (data transformation and cleansing)  
   - DAX (calculated measures and KPIs)  
   - Excel (source data preparation)  
   - Dimensional data modeling
 
-4. **Data Source** 
+5. **Data Source** 
   - Retail customer and transaction dataset
   - Includes customer demographics, orders, revenue, returns, product details, and time attributes
   - Dataset used for academic / learning purposes
 
-5. **Features & Highlights**  
+6. **Features & Highlights**  
 
    Business Problem  
     - Customer data was fragmented, making it difficult to identify high-value customers and analyze revenue per customer and return behavior across segments.
@@ -43,7 +47,4 @@
     - Highlighted behavioral differences across income and occupation segments  
     - Improved clarity and usability of customer performance reporting  
 
-6. Screenshot
 
-    ![Customer & Revenue Analysis Dashboard](https://github.com/ganeshtutika0/Territory_Lookup_Dashboard/blob/main/territory_lookup_dashboard.png)
-   ![Customer & Revenue Analysis Dashboard](https://github.com/ganeshtutika0/Territory_Lookup_Dashboard/blob/main/Customer_detail.png)
